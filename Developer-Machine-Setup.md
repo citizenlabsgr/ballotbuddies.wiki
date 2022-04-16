@@ -1,6 +1,6 @@
 - [pyenv](https://github.com/pyenv/pyenv)
 
-  - MacOS: `$ brew install pyenv`
+  - macOS: `$ brew install pyenv`
   - Linux: `$ curl https://pyenv.run | bash`
   - Add `pyenv init` to your [shell config](https://github.com/pyenv/pyenv#installation)
   - Restart your terminal
@@ -20,7 +20,7 @@
 
 - [direnv](https://direnv.net/)
 
-  - MacOS: `$ brew install direnv`
+  - macOS: `$ brew install direnv`
   - Linux: `$ sudo apt install direnv`
   - Add `direnv hook` to your [shell config](https://direnv.net/)
   - Restart your terminal
@@ -29,7 +29,7 @@
 
 - [Postgres](https://www.postgresql.org/)
 
-  - MacOS:
+  - macOS:
     - `$ brew install postgres` (or your platform's equivalent)
     - `$ brew services start postgres` (or your platform's equivalent)
   - Linux:
